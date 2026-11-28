@@ -26,10 +26,14 @@ const O2_DeploySpringJarOnLinux = ({ anchor }: { anchor: string }) => {
           </Li>
         </ULdisc>
         <hr />
-        <p className="my-8 text-2xl font-semibold"> 2️⃣ Connect to your Linode server</p>
+        <p className="my-8 text-2xl font-semibold"> 2️⃣ Connect to your Kamatera server</p>
         <ULdisc>
           <Li>
-            connect to Linode server with SSH connection (to get the IP info , login to Linode server)
+            connect to Kamatera server with SSH connection (to get the IP info , login to Kamatera{" "}
+            <a href="https://console.kamatera.com/login" className="text-blue-500" target="_blank">
+              https://console.kamatera.com/login
+            </a>{" "}
+            )
             <Highlight_ApplicationProperties code={connect_to_linode} />
           </Li>
         </ULdisc>
