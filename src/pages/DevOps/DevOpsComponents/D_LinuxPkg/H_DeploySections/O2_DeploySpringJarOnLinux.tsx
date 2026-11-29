@@ -78,7 +78,7 @@ const O2_DeploySpringJarOnLinux = ({ anchor }: { anchor: string }) => {
                 {"my-app-name"} - <SpanGrey>audit</SpanGrey>
               </Li>
               <Li>
-                LINODE_SERVER_IP - <SpanGrey>139.162.148.144</SpanGrey>
+                KAMATERA_SERVER_IP - <SpanGrey>185.229.226.120</SpanGrey>
               </Li>
             </ULdisc>
             <Highlight_ApplicationProperties code={scp_jar} />
@@ -99,11 +99,11 @@ export default O2_DeploySpringJarOnLinux;
 
 const mvn_clean_package = `mvnw.cmd clean package`;
 
-const connect_to_linode = `ssh root@139.162.148.144`;
+const connect_to_linode = `ssh root@185.229.226.120`;
 
 const mkdir_folder = `mkdir -p /opt/springboot`;
 
-const scp_jar = `scp target/{my-app-name}.jar root@{LINODE_SERVER_IP}:/opt/springboot/`;
+const scp_jar = `scp target/{my-app-name}.jar root@{KAMATERA_SERVER_IP}:/opt/springboot/`;
 
 const jar_organized = `/opt/springboot/app.jar
 /opt/springboot/logs/

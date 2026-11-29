@@ -3,6 +3,7 @@ import { ContentMenu, Loading } from "../../../../../components";
 
 import O1_CreateJar from "./O1_CreateJar";
 import O2_DeploySpringJarOnLinux from "./O2_DeploySpringJarOnLinux";
+import O3_KamateraServer from "./O3_KamateraServer";
 
 // ===========================================
 // ==     content menu (title name)         ==
@@ -10,14 +11,14 @@ import O2_DeploySpringJarOnLinux from "./O2_DeploySpringJarOnLinux";
 
 const o1_CreateJar = "1. Create Jar";
 const o2_DeploySpringJarOnLinux = "2. Deploy JAR on Linux";
-// const o3_DeployJarNginx = "3. Deploy JAR on Nginx";
+const o3_KamateraServer = "3. Kamatera Server IP";
 // const o4_DeployReactJsNginx = "4. Deploy ReactJs on Nginx";
 
 // ===========================================
 // == Update anchorList with  content menu  ==
 // ===========================================
 
-const anchorList: string[] = [o1_CreateJar, o2_DeploySpringJarOnLinux];
+const anchorList: string[] = [o1_CreateJar, o2_DeploySpringJarOnLinux, o3_KamateraServer];
 
 // ============================================
 // ============================================
@@ -72,6 +73,7 @@ const DeployLinuxMain = () => {
       {/* End Contents */}
       <O1_CreateJar anchor={o1_CreateJar} />
       <O2_DeploySpringJarOnLinux anchor={o2_DeploySpringJarOnLinux} />
+      <O3_KamateraServer anchor={o3_KamateraServer} />
       {/* <O3_DeployJarNginx anchor={o3_DeployJarNginx} />
       <O4_DeployReactJsNginx anchor={o4_DeployReactJsNginx} /> */}
 
