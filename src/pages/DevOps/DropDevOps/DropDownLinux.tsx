@@ -36,7 +36,7 @@ const DropDownLinux = () => {
 
   return (
     <section>
-      <SideDropDownTopic showList={showList} handleOpenList={handleOpenList} internalLink="/devops/linux-server" topicName="Linux server" />
+      <SideDropDownTopic showList={showList} handleOpenList={handleOpenList} internalLink="/devops/linux-server" topicName="7. Linux server" />
 
       <div
         style={showList ? { height: `${listHeight}px` } : { height: "0px" }}

@@ -35,7 +35,7 @@ const DropDownGit = () => {
 
   return (
     <section>
-      <SideDropDownTopic enableCaret={false} showList={showList} handleOpenList={handleOpenList} internalLink="/devops/git" topicName="GIT" />
+      <SideDropDownTopic enableCaret={false} showList={showList} handleOpenList={handleOpenList} internalLink="/devops/git" topicName="1. GIT" />
     </section>
   );
 };

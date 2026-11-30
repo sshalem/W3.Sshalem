@@ -34,7 +34,13 @@ const DropDownDocker = () => {
 
   return (
     <section>
-      <SideDropDownTopic enableCaret={false} showList={showList} handleOpenList={handleOpenList} internalLink="/devops/docker" topicName="Docker" />
+      <SideDropDownTopic
+        enableCaret={false}
+        showList={showList}
+        handleOpenList={handleOpenList}
+        internalLink="/devops/docker"
+        topicName="2. Docker"
+      />
 
       <div
         style={showList ? { height: `${listHeight}px` } : { height: "0px" }}

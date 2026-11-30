@@ -35,7 +35,13 @@ const DropDownRender = () => {
 
   return (
     <section>
-      <SideDropDownTopic enableCaret={false} showList={showList} handleOpenList={handleOpenList} internalLink="/devops/render" topicName="Render" />
+      <SideDropDownTopic
+        enableCaret={false}
+        showList={showList}
+        handleOpenList={handleOpenList}
+        internalLink="/devops/render"
+        topicName="4. Render"
+      />
     </section>
   );
 };

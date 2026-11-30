@@ -35,7 +35,13 @@ const DropDownNetlify = () => {
 
   return (
     <section>
-      <SideDropDownTopic enableCaret={false} showList={showList} handleOpenList={handleOpenList} internalLink="/devops/netlify" topicName="Netlify" />
+      <SideDropDownTopic
+        enableCaret={false}
+        showList={showList}
+        handleOpenList={handleOpenList}
+        internalLink="/devops/netlify"
+        topicName="3. Netlify"
+      />
     </section>
   );
 };

@@ -35,7 +35,7 @@ const DropDownNginx = () => {
 
   return (
     <section>
-      <SideDropDownTopic showList={showList} handleOpenList={handleOpenList} internalLink="/devops/nginx" topicName="NGINX" />
+      <SideDropDownTopic showList={showList} handleOpenList={handleOpenList} internalLink="/devops/nginx" topicName="5. NGINX" />
 
       <div
         style={showList ? { height: `${listHeight}px` } : { height: "0px" }}

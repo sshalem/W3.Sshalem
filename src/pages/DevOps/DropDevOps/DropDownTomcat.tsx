@@ -35,7 +35,7 @@ const DropDownTomcat = () => {
 
   return (
     <section>
-      <SideDropDownTopic showList={showList} handleOpenList={handleOpenList} internalLink="/devops/tomcat" topicName="Tomcat" />
+      <SideDropDownTopic showList={showList} handleOpenList={handleOpenList} internalLink="/devops/tomcat" topicName="6. Tomcat" />
 
       <div
         style={showList ? { height: `${listHeight}px` } : { height: "0px" }}
