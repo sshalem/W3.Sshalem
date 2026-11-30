@@ -1,22 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 import { ContentMenu, Loading } from "../../../../../components";
-import O1_DirectoryStructure from "./O1_IdentifyLinuxVersion";
-import O2_InstallJDK21 from "./O2_InstallJDK21";
-import O3_InstallPostgres from "./O3_InstallPostgres";
+import O1_InstallNGINX from "./O1_InstallNGINX";
+import O2_ImportantNGINXLocation from "./O2_ImportantNGINXLocation";
 
 // ===========================================
 // ==     content menu (title name)         ==
 // ===========================================
 
-const o1_DirectoryStructure = "1. Recommended Linux directory structure";
-const o2_InstallJDK21 = "2. Install JDK 21";
-const o3_InstallPostgres = "3. Install Postgres";
-
+const o1_InstallNGINX = "1. Install NGINX";
+const o2_ImportantNGINXLocation = "2. NGINX folders Location";
 // ===========================================
 // == Update anchorList with  content menu  ==
 // ===========================================
 
-const anchorList: string[] = [o1_DirectoryStructure, o2_InstallJDK21, o3_InstallPostgres];
+const anchorList: string[] = [o1_InstallNGINX, o2_ImportantNGINXLocation];
 
 // ============================================
 // ============================================
@@ -69,9 +66,8 @@ const InstallNginxMain = () => {
         ulRef={ulRef}
       />
       {/* End Contents */}
-      <O1_DirectoryStructure anchor={o1_DirectoryStructure} />
-      <O2_InstallJDK21 anchor={o2_InstallJDK21} />
-      <O3_InstallPostgres anchor={o3_InstallPostgres} />
+      <O1_InstallNGINX anchor={o1_InstallNGINX} />
+      <O2_ImportantNGINXLocation anchor={o2_ImportantNGINXLocation} />
       <div className="my-8 h-4">{/* {this div is only for dividing} */}</div>
     </section>
   );
