@@ -43,8 +43,10 @@ const DropDownLinuxDeploy = () => {
         className={`overflow-hidden bg-white transition-[height] duration-100 ease-in-out`}
         ref={divRef}
       >
-        <SideDropdownLink sideDropDownNavName="1. Directory Structure" internalLink="/devops/linux-deploy/directory-structure" />
-        <SideDropdownLink sideDropDownNavName="2. Install JDK, Posgres, NGINX" internalLink="/devops/linux-deploy/install-jdk-postgres-nginx" />
+        <SideDropdownLink sideDropDownNavName="Directory Structure" internalLink="/devops/linux-deploy/directory-structure" />
+        <SideDropdownLink sideDropDownNavName="1. Install JDK" internalLink="/devops/linux-deploy/install-jdk" />
+        <SideDropdownLink sideDropDownNavName="2. Install Posgres" internalLink="/devops/linux-deploy/install-postgres" />
+        <SideDropdownLink sideDropDownNavName="3. Install NGINX" internalLink="/devops/linux-deploy/install-nginx" />
       </div>
     </section>
   );

@@ -733,7 +733,9 @@ const router = createBrowserRouter(
               element: <DevOpsComponents.LinuxDeploy />,
               children: [
                 { path: "directory-structure", element: <DevOpsComponents.DirectoryStructureMain /> },
-                { path: "install-jdk-postgres-nginx", element: <DevOpsComponents.InstallJdkPostgresNginxMain /> },
+                { path: "install-jdk", element: <DevOpsComponents.InstallJdkMain /> },
+                { path: "install-postgres", element: <DevOpsComponents.InstallPostgresMain /> },
+                { path: "install-nginx", element: <DevOpsComponents.InstallNginxMain /> },
               ],
             },
           ],

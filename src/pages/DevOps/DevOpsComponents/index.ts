@@ -27,4 +27,6 @@ export { default as FileZillaMain } from "./D7_LinuxPkg/C_ConnectFileZillaSectio
 
 export { default as LinuxDeploy } from "./D8_LinuxDeployPkg/LinuxDeploy";
 export { default as DirectoryStructureMain } from "./D8_LinuxDeployPkg/A_DirectoryStructureSections/DirectoryStructureMain";
-export { default as InstallJdkPostgresNginxMain } from "./D8_LinuxDeployPkg/B_InstallJDKPostgresNginxSections/InstallJdkPostgresNginxMain";
+export { default as InstallJdkMain } from "./D8_LinuxDeployPkg/B_InstallJDKSections/InstallJdkMain";
+export { default as InstallPostgresMain } from "./D8_LinuxDeployPkg/C_InstallPostgresSections/InstallPostgresMain";
+export { default as InstallNginxMain } from "./D8_LinuxDeployPkg/D_InstallNginxSections/InstallNginxMain";
