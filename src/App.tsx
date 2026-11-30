@@ -728,6 +728,14 @@ const router = createBrowserRouter(
                 { path: "jenkins-install", element: <DevOpsComponents.JenkinsMain /> },
               ],
             },
+            {
+              path: "linux-deploy",
+              element: <DevOpsComponents.LinuxDeploy />,
+              children: [
+                { path: "directory-structure", element: <DevOpsComponents.DirectoryStructureMain /> },
+                { path: "install-jdk-postgres-nginx", element: <DevOpsComponents.InstallJdkPostgresNginxMain /> },
+              ],
+            },
           ],
         },
         {

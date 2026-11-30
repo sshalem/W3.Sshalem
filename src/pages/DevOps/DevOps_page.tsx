@@ -13,6 +13,7 @@ import DropDownLinux from "./DropDevOps/DropDownLinux";
 import DropDownGit from "./DropDevOps/DropDownGit";
 import DropDownNginx from "./DropDevOps/DropDownNginx";
 import DropDownDocker from "./DropDevOps/DropDownDocker";
+import DropDownLinuxDeploy from "./DropDevOps/DropDownLinuxDeploy";
 
 const DevOps_page = () => {
   const [showSidebar, setShowSidebar] = useState<boolean>(true);
@@ -49,6 +50,7 @@ const DevOps_page = () => {
           <DropDownNginx />
           <DropDownTomcat />
           <DropDownLinux />
+          <DropDownLinuxDeploy />
         </AsideWrapperLayout>
       )}
       <main className="css-main-outlet">

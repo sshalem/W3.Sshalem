@@ -24,3 +24,7 @@ export { default as JdkInstallMain } from "./D7_LinuxPkg/E_JdkInstallSections/Jd
 export { default as MySqlnstallMain } from "./D7_LinuxPkg/I_MySqlSections/MySqlnstallMain";
 export { default as JenkinsMain } from "./D7_LinuxPkg/J_JenkinsSections/JenkinsMain";
 export { default as FileZillaMain } from "./D7_LinuxPkg/C_ConnectFileZillaSections/FileZillaMain";
+
+export { default as LinuxDeploy } from "./D8_LinuxDeployPkg/LinuxDeploy";
+export { default as DirectoryStructureMain } from "./D8_LinuxDeployPkg/A_DirectoryStructureSections/DirectoryStructureMain";
+export { default as InstallJdkPostgresNginxMain } from "./D8_LinuxDeployPkg/B_InstallJDKPostgresNginxSections/InstallJdkPostgresNginxMain";
