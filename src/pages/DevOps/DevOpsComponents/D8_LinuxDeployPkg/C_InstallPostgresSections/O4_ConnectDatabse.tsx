@@ -5,7 +5,7 @@ create_linode_server --> (DEVOPS)(LINUX)(create server server)
 import { Li, MainChildArea, ULdisc } from "../../../../../components";
 import { Highlight_ApplicationProperties, SpanEmerald } from "../../../../../components/Highlight";
 
-const O3_ConnectDatabse = ({ anchor }: { anchor: string }) => {
+const O4_ConnectDatabse = ({ anchor }: { anchor: string }) => {
   return (
     <MainChildArea anchor={anchor}>
       <div>
@@ -19,7 +19,7 @@ const O3_ConnectDatabse = ({ anchor }: { anchor: string }) => {
             Connect to <SpanEmerald>family_album</SpanEmerald> databse , verify I'm in Linux prompt
           </Li>
           <Li>
-            Run command
+            Run command below, no need to add <SpanEmerald>su</SpanEmerald> to command
             <Highlight_ApplicationProperties code={_2_} />
           </Li>
           <Li>
@@ -32,7 +32,7 @@ const O3_ConnectDatabse = ({ anchor }: { anchor: string }) => {
     </MainChildArea>
   );
 };
-export default O3_ConnectDatabse;
+export default O4_ConnectDatabse;
 
 const _1_ = `# connect with SSH 
 ssh root@185.229.226.120`;
