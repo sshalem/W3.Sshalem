@@ -37,19 +37,9 @@ const useraddParameters: UseraddParameter[] = [
   },
 ];
 
-const O3_CreateServiceAccount = ({ anchor }: { anchor: string }) => {
+const O2_CreateSystemdAccount = ({ anchor }: { anchor: string }) => {
   return (
     <MainChildArea anchor={anchor}>
-      <div>
-        <p className="mb-8 text-xl font-semibold">Dedicated Linux User </p>
-        <ULdisc>
-          <Li>safer setup: administer everything as root</Li>
-          <Li>the dedicated user accont , have privileges only to what he realy needs</Li>
-          <Li>Spring Boot application will run as the dedicated family-album system user.</Li>
-        </ULdisc>
-        <Highlight_ApplicationProperties code={_0_} />
-      </div>
-
       <div>
         <p className="mb-8 text-xl font-semibold">Create the service account</p>
         <ULdisc>
@@ -89,20 +79,7 @@ const O3_CreateServiceAccount = ({ anchor }: { anchor: string }) => {
     </MainChildArea>
   );
 };
-export default O3_CreateServiceAccount;
-const _0_ = `root
-  |
-  +-- Install / update software
-  +-- Configure Nginx
-  +-- Configure PostgreSQL
-  +-- Deploy new JAR versions
-  +-- Manage systemd
-  |
-  +-- family-album
-        |
-        +-- Runs Spring Boot
-        +-- Stores uploaded photos
-        +-- Writes application logs`;
+export default O2_CreateSystemdAccount;
 
 const _1_ = `useradd --system --home-dir /opt/family-album --no-create-home --shell /usr/sbin/nologin family-album`;
 

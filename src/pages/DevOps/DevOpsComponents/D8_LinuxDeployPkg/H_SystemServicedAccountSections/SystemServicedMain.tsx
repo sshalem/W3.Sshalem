@@ -1,18 +1,24 @@
 import { useEffect, useRef, useState } from "react";
 import { ContentMenu, Loading } from "../../../../../components";
-import O1_CreateSystemdAccount from "./O1_CreateSystemdAccount";
+import O1_DedicatedLinuxUser from "./O1_DedicatedLinuxUser";
+import O2_CreateSystemdAccount from "./O2_CreateSystemdAccount";
+import O3_CreateServiceConfig from "./O3_CreateServiceConfig";
+import O4_ReloadEnableStart from "./O4_ReloadEnableStart";
 
 // ===========================================
 // ==     content menu (title name)         ==
 // ===========================================
 
-const o1_CreateSystemdAccount = "1. Create Systemd Account";
+const o1_DedicatedLinuxUser = "1. Dedicated Linux User";
+const o2_CreateSystemdAccount = "2. Create Systemd Account";
+const o3_CreateServiceConfig = "3. Create Service Configuration";
+const o4_ReloadEnableStart = "4. Reload Enable Start";
 
 // ===========================================
 // == Update anchorList with  content menu  ==
 // ===========================================
 
-const anchorList: string[] = [o1_CreateSystemdAccount];
+const anchorList: string[] = [o1_DedicatedLinuxUser, o2_CreateSystemdAccount, o3_CreateServiceConfig, o4_ReloadEnableStart];
 
 // ============================================
 // ============================================
@@ -65,7 +71,10 @@ const SystemServicedMain = () => {
         ulRef={ulRef}
       />
       {/* End Contents */}
-      <O1_CreateSystemdAccount anchor={o1_CreateSystemdAccount} />
+      <O1_DedicatedLinuxUser anchor={o1_DedicatedLinuxUser} />
+      <O2_CreateSystemdAccount anchor={o2_CreateSystemdAccount} />
+      <O3_CreateServiceConfig anchor={o3_CreateServiceConfig} />
+      <O4_ReloadEnableStart anchor={o4_ReloadEnableStart} />
       <div className="my-8 h-4">{/* {this div is only for dividing} */}</div>
     </section>
   );

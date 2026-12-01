@@ -7,7 +7,7 @@ import { Li, MainChildArea, ULdisc } from "../../../../../components";
 const O3_SaveFile = ({ anchor }: { anchor: string }) => {
   return (
     <MainChildArea anchor={anchor}>
-      <div className="my-4 text-xl font-semibold">Save the file</div>
+      <div className="my-4 text-xl font-semibold">Save and exit nano</div>
 
       <ULdisc>
         <Li>Press Ctrl + O to save.</Li>

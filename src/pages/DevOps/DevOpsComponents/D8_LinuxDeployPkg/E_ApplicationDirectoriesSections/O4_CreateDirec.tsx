@@ -51,10 +51,10 @@ const O4_CreateDirec = ({ anchor }: { anchor: string }) => {
           <tbody className="divide-y divide-gray-200">
             {directories.map((item) => (
               <tr key={item.directory} className="transition-colors hover:bg-gray-50/50">
-                <td className="px-4 py-3.5 align-middle">
+                <td className="px-4 py-2 align-middle">
                   <code className="rounded bg-emerald-100 px-2 py-1 font-mono text-base text-gray-800">{item.directory}</code>
                 </td>
-                <td className="px-4 py-3.5 align-middle text-base text-gray-700">{item.purpose}</td>
+                <td className="px-4 py-2 align-middle text-base text-gray-700">{item.purpose}</td>
               </tr>
             ))}
           </tbody>

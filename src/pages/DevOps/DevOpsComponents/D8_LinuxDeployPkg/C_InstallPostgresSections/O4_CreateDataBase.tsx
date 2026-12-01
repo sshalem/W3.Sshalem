@@ -68,10 +68,10 @@ const O4_CreateDataBase = ({ anchor }: { anchor: string }) => {
               <tbody className="divide-y divide-gray-200">
                 {commandPartsCreateDataBase.map((item) => (
                   <tr key={item.part} className="transition-colors hover:bg-gray-50/50">
-                    <td className="px-4 py-3.5 align-middle">
+                    <td className="px-4 py-2 align-middle">
                       <code className="rounded bg-emerald-100 px-2 py-1 font-mono text-base text-gray-800">{item.part}</code>
                     </td>
-                    <td className="px-4 py-3.5 align-middle text-base text-gray-700">{item.meaning}</td>
+                    <td className="px-4 py-2 align-middle text-base text-gray-700">{item.meaning}</td>
                   </tr>
                 ))}
               </tbody>
