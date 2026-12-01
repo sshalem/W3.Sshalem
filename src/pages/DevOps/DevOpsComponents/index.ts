@@ -32,3 +32,5 @@ export { default as InstallPostgresMain } from "./D8_LinuxDeployPkg/C_InstallPos
 export { default as InstallNginxMain } from "./D8_LinuxDeployPkg/D_InstallNginxSections/InstallNginxMain";
 export { default as AppDirectoriesMain } from "./D8_LinuxDeployPkg/E_ApplicationDirectoriesSections/AppDirectoriesMain";
 export { default as ExternalAppConfiFileMain } from "./D8_LinuxDeployPkg/F_ExternalConfigSections/ExternalAppConfiFileMain";
+export { default as UploadJarMain } from "./D8_LinuxDeployPkg/G_UploadJarSections/UploadJarMain";
+export { default as SystemServicedMain } from "./D8_LinuxDeployPkg/H_SystemServicedAccountSections/SystemServicedMain";

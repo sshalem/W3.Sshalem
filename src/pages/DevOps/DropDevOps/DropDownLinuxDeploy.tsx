@@ -49,6 +49,8 @@ const DropDownLinuxDeploy = () => {
         <SideDropdownLink sideDropDownNavName="3. Install NGINX" internalLink="/devops/linux-deploy/install-nginx" />
         <SideDropdownLink sideDropDownNavName="4. Linux Directories" internalLink="/devops/linux-deploy/directories" />
         <SideDropdownLink sideDropDownNavName="5. External properties file" internalLink="/devops/linux-deploy/external-app-properties" />
+        <SideDropdownLink sideDropDownNavName="6. Upload Jar file" internalLink="/devops/linux-deploy/upload-jar" />
+        <SideDropdownLink sideDropDownNavName="7. Systemd account" internalLink="/devops/linux-deploy/systemd-service" />
       </div>
     </section>
   );

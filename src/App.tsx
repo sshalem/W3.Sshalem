@@ -738,6 +738,8 @@ const router = createBrowserRouter(
                 { path: "install-nginx", element: <DevOpsComponents.InstallNginxMain /> },
                 { path: "directories", element: <DevOpsComponents.AppDirectoriesMain /> },
                 { path: "external-app-properties", element: <DevOpsComponents.ExternalAppConfiFileMain /> },
+                { path: "upload-jar", element: <DevOpsComponents.UploadJarMain /> },
+                { path: "systemd-service", element: <DevOpsComponents.SystemServicedMain /> },
               ],
             },
           ],
