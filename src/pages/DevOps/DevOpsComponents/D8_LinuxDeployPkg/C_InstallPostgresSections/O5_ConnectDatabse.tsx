@@ -5,7 +5,7 @@ create_linode_server --> (DEVOPS)(LINUX)(create server server)
 import { Li, MainChildArea, ULdisc } from "../../../../../components";
 import { Highlight_ApplicationProperties, SpanEmerald } from "../../../../../components/Highlight";
 
-const O4_ConnectDatabse = ({ anchor }: { anchor: string }) => {
+const O5_ConnectDatabse = ({ anchor }: { anchor: string }) => {
   return (
     <MainChildArea anchor={anchor}>
       <div>
@@ -32,7 +32,7 @@ const O4_ConnectDatabse = ({ anchor }: { anchor: string }) => {
     </MainChildArea>
   );
 };
-export default O4_ConnectDatabse;
+export default O5_ConnectDatabse;
 
 const _1_ = `# connect with SSH 
 ssh root@185.229.226.120`;

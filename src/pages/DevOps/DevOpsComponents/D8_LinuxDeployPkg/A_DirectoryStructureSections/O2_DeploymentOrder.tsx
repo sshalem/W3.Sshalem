@@ -17,11 +17,14 @@ const O2_DeploymentOrder = ({ anchor }: { anchor: string }) => {
           Install <SpanYellow>PostgreSQL</SpanYellow> and create the <SpanYellow>Family Album database</SpanYellow> and <SpanYellow>user</SpanYellow>.
         </Li>
         <Li>
+          Install <SpanYellow>NGINX</SpanYellow>
+        </Li>
+        <Li>
           Create the application directories under <SpanEmerald>/opt</SpanEmerald> , <SpanEmerald>/etc</SpanEmerald>,{" "}
           <SpanEmerald>/var/lib</SpanEmerald>, and <SpanEmerald>/var/log</SpanEmerald>.
         </Li>
+        <Li>Configure the external production Spring profile.</Li>
         <Li>Upload the executable JAR.</Li>
-        <Li>Configure the production Spring profile.</Li>
         <Li>
           Create a <SpanYellow>systemd</SpanYellow> service so the application starts automatically after reboot.
         </Li>

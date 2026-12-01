@@ -30,3 +30,5 @@ export { default as DirectoryStructureMain } from "./D8_LinuxDeployPkg/A_Directo
 export { default as InstallJdkMain } from "./D8_LinuxDeployPkg/B_InstallJDKSections/InstallJdkMain";
 export { default as InstallPostgresMain } from "./D8_LinuxDeployPkg/C_InstallPostgresSections/InstallPostgresMain";
 export { default as InstallNginxMain } from "./D8_LinuxDeployPkg/D_InstallNginxSections/InstallNginxMain";
+export { default as AppDirectoriesMain } from "./D8_LinuxDeployPkg/E_ApplicationDirectoriesSections/AppDirectoriesMain";
+export { default as ExternalAppConfiFileMain } from "./D8_LinuxDeployPkg/F_ExternalConfigSections/ExternalAppConfiFileMain";

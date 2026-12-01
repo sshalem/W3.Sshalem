@@ -736,6 +736,8 @@ const router = createBrowserRouter(
                 { path: "install-jdk", element: <DevOpsComponents.InstallJdkMain /> },
                 { path: "install-postgres", element: <DevOpsComponents.InstallPostgresMain /> },
                 { path: "install-nginx", element: <DevOpsComponents.InstallNginxMain /> },
+                { path: "directories", element: <DevOpsComponents.AppDirectoriesMain /> },
+                { path: "external-app-properties", element: <DevOpsComponents.ExternalAppConfiFileMain /> },
               ],
             },
           ],

@@ -5,7 +5,7 @@ create_linode_server --> (DEVOPS)(LINUX)(create server server)
 import { MainChildArea } from "../../../../../components";
 import { Highlight_ApplicationProperties } from "../../../../../components/Highlight";
 
-const O5_UsefullPostgreCommands = ({ anchor }: { anchor: string }) => {
+const O6_UsefullPostgreCommands = ({ anchor }: { anchor: string }) => {
   return (
     <MainChildArea anchor={anchor}>
       <div>
@@ -40,7 +40,7 @@ const O5_UsefullPostgreCommands = ({ anchor }: { anchor: string }) => {
     </MainChildArea>
   );
 };
-export default O5_UsefullPostgreCommands;
+export default O6_UsefullPostgreCommands;
 
 const _1_ = `sudo -u postgres psql -c "\\du"`;
 
