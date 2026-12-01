@@ -2,7 +2,7 @@
 /devops/linux-server/create-server#create_linode_server
 create_linode_server --> (DEVOPS)(LINUX)(create server server)
 */
-import { Li, MainChildArea, ULDecimal, ULdisc } from "../../../../../components";
+import { Li, MainChildArea, ULDecimal } from "../../../../../components";
 import { Highlight_ApplicationProperties, SpanEmerald } from "../../../../../components/Highlight";
 
 const O2_ApplinuxPropFile = ({ anchor }: { anchor: string }) => {
@@ -20,30 +20,6 @@ const O2_ApplinuxPropFile = ({ anchor }: { anchor: string }) => {
         <Li>
           paste the content
           <Highlight_ApplicationProperties code={_2_} />
-        </Li>
-        <Li>
-          Save the file
-          <ULdisc>
-            <Li>Press Ctrl + O to save.</Li>
-            <Li>Press Enter to confirm the filename.</Li>
-            <Li>Press Ctrl + X to exit.</Li>
-          </ULdisc>
-        </Li>
-        <Li>
-          Set secure file permissions
-          <Highlight_ApplicationProperties code={_3_} />
-          This means:
-          <ULdisc>
-            <Li>Root can read and modify the file.</Li>
-            <Li>
-              The <SpanEmerald>family-album</SpanEmerald> service can read it.
-            </Li>
-            <Li>Other Linux users cannot read it.</Li>
-          </ULdisc>
-        </Li>
-        <Li>
-          Verify
-          <Highlight_ApplicationProperties code={_4_} />
         </Li>
       </ULDecimal>
     </MainChildArea>
@@ -88,10 +64,3 @@ spring.servlet.multipart.max-request-size=100MB
 
 # CORS configuration - Linux production
 app.cors.allowed-origins=https://family-album-shalem.xubi.org`;
-
-const _3_ = `chown root:family-album /etc/family-album/application-linux.properties
-chmod 640 /etc/family-album/application-linux.properties`;
-
-const _4_ = `ls -l /etc/family-album/
-
-cat /etc/family-album/application-linux.properties`;

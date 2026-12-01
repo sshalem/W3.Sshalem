@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { ContentMenu, Loading } from "../../../../../components";
 import O1_ExternalAppProperties from "./O1_ExternalAppProperties";
 import O2_ApplinuxPropFile from "./O2_ApplinuxPropFile";
+import O4_SetPermissions from "./O4_SetPermissions";
+import O3_SaveFile from "./O3_SaveFile";
 
 // ===========================================
 // ==     content menu (title name)         ==
@@ -9,12 +11,14 @@ import O2_ApplinuxPropFile from "./O2_ApplinuxPropFile";
 
 const o1_ExternalAppProperties = "1. External application.properties file";
 const o2_ApplinuxPropFile = "2. application.linux-properties";
+const o3_SaveFile = "3. nano Save the File";
+const o4_SetPermissions = "4. Set Permissions";
 
 // ===========================================
 // == Update anchorList with  content menu  ==
 // ===========================================
 
-const anchorList: string[] = [o1_ExternalAppProperties, o2_ApplinuxPropFile];
+const anchorList: string[] = [o1_ExternalAppProperties, o2_ApplinuxPropFile, o3_SaveFile, o4_SetPermissions];
 
 // ============================================
 // ============================================
@@ -69,6 +73,8 @@ const ExternalAppConfiFileMain = () => {
       {/* End Contents */}
       <O1_ExternalAppProperties anchor={o1_ExternalAppProperties} />
       <O2_ApplinuxPropFile anchor={o2_ApplinuxPropFile} />
+      <O3_SaveFile anchor={o3_SaveFile} />
+      <O4_SetPermissions anchor={o4_SetPermissions} />
       <div className="my-8 h-4">{/* {this div is only for dividing} */}</div>
     </section>
   );
